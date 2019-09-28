@@ -9,36 +9,36 @@ RESTing with Flask
 
 == Table of Contents
 
-link:intro[Introduction]
+link:Introduction[Introduction]
 
-link:ide[Prerequisites, Components, Development Environment]
+link:Prerequisites-Components-IDE[Prerequisites, Components, Development Environment]
 
 Basics
 
-link:collections-and-methods[Collections and Methods]
+link:Collections-and-Methods[Collections and Methods]
 
-link:logging[Logging]
+link:Logging[Logging]
 
-link:testing[Testing]
+link:Testing[Testing]
 
-link:database[Database Back-end]
+link:Database-Backend[Database Back-end]
 
-link:queries[Queries]
+link:Queries[Queries]
 
-link:validation-schema[Schema-based Validation]
+link:Schema-based-Validation[Schema-based Validation]
 
-link:production-deployment[Production Deployment]
+link:Production-Deployment[Production Deployment]
 
 Advanced Topics
 
-link:a-and-a[Authentication and Authorization]
+link:Authentication-and-Authorization[Authentication and Authorization]
 
-link:long-ops[Lengthy Operations]
+link:Lengthy-Operations[Lengthy Operations]
 
-link:bulk-ops[Bulk Operations]
+link:Bulk-Operations[Bulk Operations]
 
-link:subscriptions[Subscriptions]
+link:Subscriptions[Subscriptions]
 
-link:constraints[Constraints]
+link:Constraints[Constraints]
 
-link:prometheus[Instrumenting for Prometheus]
+link:Instrumenting-for-Prometheus[Instrumenting for Prometheus]
