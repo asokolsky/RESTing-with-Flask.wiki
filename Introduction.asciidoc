@@ -5,7 +5,7 @@ As I understand those now.
 
 === Sample Code
 
-Each chapter is accompanied by link:../../[the sources] implementing the
+Each chapter is accompanied by link:../[the sources] implementing the
 concepts discussed in the chapter.
 
 === References
