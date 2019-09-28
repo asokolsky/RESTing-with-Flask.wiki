@@ -6,6 +6,7 @@ RESTing with Flask
 :Date:      August 30, 2019
 :Revision:  2019.09.28
 
+{revision}
 
 == Table of Contents
 
@@ -42,3 +43,5 @@ link:Subscriptions[Subscriptions]
 link:Constraints[Constraints]
 
 link:Instrumenting-for-Prometheus[Instrumenting for Prometheus]
+
+include::Introduction.asciidoc
