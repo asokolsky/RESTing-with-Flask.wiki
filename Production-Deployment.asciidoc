@@ -1,2 +1,23 @@
 == Production Deployment
 
+Here are few reasons why our Farm is not really suitable for the production
+deployment:
+
+* Every time you launch flask it tells you it is good for development only;
+* A single process is used to serve the requests.  That along with
+link:https://wiki.python.org/moin/GlobalInterpreterLock[GIL] severely limits
+concurrency.  In practical terms, our Farm runs on one core of your CPU,
+even if 7 more are idling.
+* Python being an interpreter, just does not have raw performance to crunch
+all these network data and HTTP headers fast enough.  Native code is better
+suited for that.
+
+I favor the following approach that involves running:
+
+* link:https://en.wikipedia.org/wiki/Nginx[NGINX] as a front end serving static
+content.  Dynamic content requests (e.g. REST calls) are routed to:
+* link:https://uwsgi-docs.readthedocs.io/en/latest/[uWSGI] as a flask runner
+
+NGINX does heavy lifting of HTTP header processing while speaking an efficient
+binary link:https://uwsgi-docs.readthedocs.io/en/latest/Protocol.html[uwsgi]
+protocol to the Farm instances.

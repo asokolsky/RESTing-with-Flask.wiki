@@ -16,7 +16,7 @@ link:Schema-based-Validation[Schema-based Validation]
 
 link:Database-Backend[Database Back-end]
 
-link:Queries[Queries]
+link:Pagination-and-Queries[Pagination and Queries]
 
 link:Production-Deployment[Production Deployment]
 

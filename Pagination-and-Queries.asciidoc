@@ -1,0 +1,21 @@
+== Pagination and Queries
+
+Query language is are not a part of REST.  However I found support for queries
+to be indispensable.  We know that one can easily retrieve all the farm animas
+with:
+
+```
+farm get /api/v1/animal
+```
+
+But what if we are interested in chicken only?  We want a way to issue queries
+which would look "natural".  This language should still leave
+link:https://www.w3.org/Addressing/URL/url-spec.html[HTTP URL valid].
+
+How about something like this:
+
+```
+farm get /api/v1/animal?species+eq+chicken&weight+lt+5000
+```
+
+Which translates into: get e al teh chickens weighting less than 5000 grammes.
