@@ -1,12 +1,13 @@
 == Database Back-end
 
-There are many databases in the world.
+There are many databases out there.  I grew to like
+link:http://couchdb.apache.org/[CouchDB] because:
 
-I grew to like CouchDB because it has REST APIs itself and is ideally suited
-for storing JSON data.
+* it has REST APIs itself and
+* is ideally suited for storing JSON data.
 
-We want for the database to be pluggable. To the extent that the one can be
-unplugged and RAM be used for storage.  This would result in speed and
+We also want for the database to be pluggable. To the extent that the one can
+be unplugged and RAM be used for storage.  This would result in speed and
 simplicity (ideal for testing!) while introducing severe limitations on
 scalability.  After all, in this case, only instance of the server process will
 be able to serve requests.

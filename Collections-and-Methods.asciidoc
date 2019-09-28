@@ -1,3 +1,4 @@
 == Collections and Methods
 
-link:../tree/master/02[Section 02] Introduces the first version of the Farm REST API.
+link:../tree/master/02[Section 02] Introduces the first version of the
+Farm REST API.

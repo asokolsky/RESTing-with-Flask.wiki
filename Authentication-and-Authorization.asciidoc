@@ -1,1 +1,10 @@
 == Authentication and Authorization
+
+Authentication answers a question "who are you?"
+
+Authorization answers a question "what permissions do you have?"
+
+In the spirit of state-less REST services we will be doing A&A using
+link:https://en.wikipedia.org/wiki/JSON_Web_Token[JSON Web Tokens] and
+link:https://en.wikipedia.org/wiki/Role-based_access_control[role-based
+access control]
