@@ -45,13 +45,16 @@ link:Constraints[Constraints]
 
 link:Instrumenting-for-Prometheus[Instrumenting for Prometheus]
 
-//
+= RESTing with Flask
 
 include::Introduction.asciidoc[]
+
 include::Prerequisites-Components-IDE.asciidoc[]
 
 = Basics
 
 include::Collections-and-Methods.asciidoc[]
+
 include::Logging.asciidoc[]
+
 include::Testing.asciidoc[]
