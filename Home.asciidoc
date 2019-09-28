@@ -8,7 +8,7 @@ RESTing with Flask
 
 {revision}
 
-== Table of Contents
+= Table of Contents
 
 link:Introduction[Introduction]
 
@@ -44,4 +44,13 @@ link:Constraints[Constraints]
 
 link:Instrumenting-for-Prometheus[Instrumenting for Prometheus]
 
-include::Introduction.asciidoc
+//
+
+include::Introduction.asciidoc[]
+include::Prerequisites-Components-IDE.asciidoc[]
+
+= Basics
+
+include::Collections-and-Methods.asciidoc[]
+include::Logging.asciidoc[]
+include::Testing.asciidoc[]
