@@ -1,0 +1,12 @@
+== Introduction
+
+This is my attempt to write down my understanding of the best
+practices in building REST applications as I understand those now.
+
+=== Sample Code
+
+Each chapter is accompanied by the sources implementing the
+concepts discussed in the chapter.
+
+=== References
+

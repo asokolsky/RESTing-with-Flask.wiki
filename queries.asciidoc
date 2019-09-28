@@ -1,0 +1,3 @@
+== Queries
+
+Query language is are not a part of REST.  However I found it to be indispensable.
