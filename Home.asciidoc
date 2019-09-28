@@ -47,6 +47,11 @@ link:Instrumenting-for-Prometheus[Instrumenting for Prometheus]
 
 = RESTing with Flask
 
+The following should be the text body, not links.  Once GitHub
+link:https://github.com/github/markup/issues/1095[supports
+AsciiDoc include directive].
+
+
 include::Introduction.asciidoc[]
 
 include::Prerequisites-Components-IDE.asciidoc[]
