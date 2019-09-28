@@ -2,14 +2,15 @@
 
 We use python3 unittest framework for testing.
 
-The definitive documentation is here: https://docs.python.org/3/library/unittest.html
+The definitive documentation is here:
+
+* https://docs.python.org/3/library/unittest.html
+* https://flask.palletsprojects.com/en/1.1.x/testing/
 
 Good primers are also available:
 
 * https://diveinto.org/python3/unit-testing.html
 * https://realpython.com/python-testing/
-* http://www.blog.pythonlibrary.org/2016/07/07/python-3-testing-an-intro-to-unittest/
+* https://www.patricksoftwareblog.com/unit-testing-a-flask-application/
 
-See link:../tree/master/02[section 02] for our first Farm test
-implementation.
-
+See link:../tree/master/02[section 02] for our first Farm test implementation.
