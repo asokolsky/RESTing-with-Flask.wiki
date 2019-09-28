@@ -21,11 +21,11 @@ link:Logging[Logging]
 
 link:Testing[Testing]
 
+link:Schema-based-Validation[Schema-based Validation]
+
 link:Database-Backend[Database Back-end]
 
 link:Queries[Queries]
-
-link:Schema-based-Validation[Schema-based Validation]
 
 link:Production-Deployment[Production Deployment]
 

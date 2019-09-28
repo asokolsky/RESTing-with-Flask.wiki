@@ -1,3 +1,15 @@
 == Testing
 
-sdsd
+We use python3 unittest framework for testing.
+
+The definitive documentation is here: https://docs.python.org/3/library/unittest.html
+
+Good primers are also available:
+
+* https://diveinto.org/python3/unit-testing.html
+* https://realpython.com/python-testing/
+* http://www.blog.pythonlibrary.org/2016/07/07/python-3-testing-an-intro-to-unittest/
+
+See link:../tree/master/02[section 02] for our first Farm test
+implementation.
+
