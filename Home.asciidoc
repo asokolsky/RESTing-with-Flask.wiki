@@ -9,22 +9,22 @@ RESTing with Flask
 {Author}
 {revision}
 
-The following should be the text body, not links.  Once GitHub
-link:https://github.com/github/markup/issues/1095[supports
-AsciiDoc include directive].
+//The following should be the text body, not links.  Once GitHub
+//link:https://github.com/github/markup/issues/1095[supports
+//AsciiDoc include directive].
 
 
-include::Introduction.asciidoc[]
+include::Introduction[]
 
-include::Prerequisites-Components-IDE.asciidoc[]
+include::Prerequisites-Components-IDE[]
 
 = Basics
 
-include::Collections-and-Methods.asciidoc[]
+include::Collections-and-Methods[]
 
-include::Logging.asciidoc[]
+include::Logging[]
 
-include::Testing.asciidoc[]
+include::Testing[]
 
 Getting Production-Ready
 
