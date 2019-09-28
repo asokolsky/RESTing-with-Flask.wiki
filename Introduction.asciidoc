@@ -1,12 +1,13 @@
 == Introduction
 
-This is my attempt to write down my understanding of the best
-practices in building REST applications as I understand those now.
+This is my take on the best practices in building REST applications in flask.
+As I understand those now.
 
 === Sample Code
 
-Each chapter is accompanied by the sources implementing the
+Each chapter is accompanied by link:../../[the sources] implementing the
 concepts discussed in the chapter.
 
 === References
 
+https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world
