@@ -1,2 +1,3 @@
+[.text-center]
 This is a work in progress. +
 (c)  Alex Sokolsky, 2019
