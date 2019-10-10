@@ -11,3 +11,27 @@ be unplugged and RAM be used for storage.  This would result in speed and
 simplicity (ideal for testing!) while introducing severe limitations on
 scalability.  After all, in this case, only instance of the server process will
 be able to serve requests.
+
+=== Brining the CouchDB Online.
+
+I installed CouchDB using:
+
+-----------------------
+sudo apt-get install couchdb
+-----------------------
+
+Here is a link:https://docs.couchdb.org/en/stable/intro/tour.html[good place
+to start reading up on CouchDB].
+
+I had just one problem: I was not able to logon when I pointed web browser to
+link:http://127.0.0.1:5984/_utils/[Fauxton].  I had to reset the CouchDB admin
+password:
+
+1. Edit /opt/couchdb/etc/local.ini
+2. In the [admin] section add
+admin=secret
+
+Now you can use admin/secret as credentials for
+link:http://127.0.0.1:5984/_utils/[Fauxton].
+Then select Configuration on the left and click configure as a single node.
+Then select Verify on the left and click Verify Installation.

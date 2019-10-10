@@ -1,4 +1,6 @@
 == Collections and Methods
 
+FIXME: Talk history, CRUD, basics of collection with POST/DELETE/GET and PATCH PUT
+
 link:../tree/master/02[Section 02] Introduces the first version of the
 Farm REST API.
