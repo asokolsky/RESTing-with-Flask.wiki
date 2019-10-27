@@ -1,14 +1,13 @@
 == Schema-based Validation
 
-So far we allowed for the animal data to be almost free form.  As long as there
+So far we allowed for the animal data to be almost free-form.  As long as there
 is a unique id, we stored pretty much any data supplied in JSON format.  While
 flexible, this approach severely limits our abilities to efficiently store or
-process data.  For example, is you store animal weigh today in pounds and
+process data.  For example, if you store animal weight today in pounds and
 tomorrow switch to grammes, it may be hard to notice until you think how to
 measure animal weight in advance.
 
 link:https://github.com/keleshev[Vladimir Keleshev]'s
 link:https://github.com/keleshev/schema[python schema package] will help us to
-solve this problem.
-
+solve this problem. We improve a package by improving support for Enums.
 
