@@ -9,5 +9,5 @@ measure animal weight in advance.
 
 link:https://github.com/keleshev[Vladimir Keleshev]'s
 link:https://github.com/keleshev/schema[python schema package] will help us to
-solve this problem. We improve a package by improving support for Enums.
+solve this problem. We improve the package by adding support for Enums.
 
