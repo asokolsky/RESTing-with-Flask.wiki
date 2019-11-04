@@ -35,3 +35,14 @@ Now you can use admin/secret as credentials for
 link:http://127.0.0.1:5984/_utils/[Fauxton].
 Then select Configuration on the left and click configure as a single node.
 Then select Verify on the left and click Verify Installation.
+
+Next we need to allow for the flask app
+link:https://docs.couchdb.org/en/latest/config/couchdb.html#base-couchdb-options[make
+changes to CouchDB]:
+1. Open CouchDB
+link:http://127.0.0.1:5984/_utils/#_config/couchdb@127.0.0.1[configuration]
+2. Locate section [couchdb]
+3. Locate setting default_security
+4. Change its value from admin_local to everyone
+
+Finally you will need to create a database named db_animal.
