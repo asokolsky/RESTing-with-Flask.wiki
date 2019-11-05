@@ -16,11 +16,11 @@ RESTing with Flask
 
 include::Introduction[]
 
-include::Prerequisites-Components-IDE[]
+include::Prerequisites-Components-IDE[Prerequisites, Components, IDE]
 
 = Basics
 
-include::Collections-and-Methods[]
+include::Collections-and-Methods[Collections and Methods]
 
 include::Logging[]
 
