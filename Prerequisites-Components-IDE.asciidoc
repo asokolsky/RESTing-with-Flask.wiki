@@ -3,4 +3,4 @@
 These are covered in link:../tree/master/00[section 00].
 
 Minimum REST server in flask as well as python REST client are
-implemented in link:../tree/master/01[section 01].
+implemented in link:../tree/master/01.prerequisites[section 01].
