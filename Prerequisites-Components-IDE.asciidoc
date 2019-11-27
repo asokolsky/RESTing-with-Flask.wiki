@@ -1,6 +1,6 @@
 == Prerequisites, Components, Development Environment
 
-These are covered in link:../tree/master/00[section 00].
+These are covered in link:../tree/master/00.prerequisites[section 00.prerequisites].
 
 Minimum REST server in flask as well as python REST client are
-implemented in link:../tree/master/01.prerequisites[section 01].
+implemented in link:../tree/master/01[section 01].
